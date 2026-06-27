@@ -1,18 +1,41 @@
-### Hi there 👋, my name is Kasper Grøntved
-- 👯 I am currently employed as a full time Ph.D. candidate at the UAS Center at the University of Southern Denmark
-- ⚡ My goal for 2024 is to contribute to the open-source robotics community
+# Hi, I'm Kasper Grøntved 👋
 
-### Skills 
-* C/C++
-* Python
-* Java 
-* VHDL 
-* Bash
+Software engineer and researcher focused on AI systems and autonomous robotics. I recently completed my Ph.D. at the [UAS Center, University of Southern Denmark](https://www.sdu.dk/en/forskning/uascenter), where my work centred on multi-UAV task allocation and trajectory planning.
 
-### More!
-Visit my site to follow along: 
-https://blog.grontved.dk
+Currently at **Colourbox**, building AI agent tooling — LLM-powered coding assistants, unified model APIs, vLLM infrastructure, and internal developer tools.
 
-### Overview
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=kasperg3&hide=contribs&count_private=true&show_icons=true,prs)
+---
 
+## Current Focus
+
+- **AI Agents & LLMs** — building agent frameworks, multimodal RAG pipelines, and LLM-backed developer tooling
+- **Autonomous Robotics** — multi-robot/UAV task allocation and coverage path planning
+- **Open Source** — maintaining Python libraries for trajectory and task generation
+
+---
+
+## Notable Open Source Projects
+
+| Project | Description | Stars |
+|---|---|---|
+| [trajallocpy](https://github.com/kasperg3/trajallocpy) | Decentralized multi-robot task allocation for area coverage | ⭐ 10 |
+| [trajgenpy](https://github.com/kasperg3/trajgenpy) | Python library for trajectory task generation | ⭐ 10 |
+| [HopDatabase](https://github.com/kasperg3/HopDatabase) | Database of hop varieties for the brewing industry | ⭐ 13 |
+
+---
+
+## Skills
+
+**Languages:** Python · C/C++ · Rust · TypeScript · Bash
+
+**Domains:** LLM tooling · Multi-agent systems · UAV path planning · Computer vision · Data engineering
+
+---
+
+## Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=kasperg3&hide=contribs&count_private=true&show_icons=true)
+
+---
+
+🌐 [grontved.xyz](https://www.grontved.xyz)
